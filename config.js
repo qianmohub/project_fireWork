@@ -7,19 +7,19 @@ window.configData = {
     debugTime: null,
 
     // 倒计时目标时间
-    countdownTargetTime: "2026/02/17 00:00:00",
+    countdownTargetTime: "2027/01/01 00:00:00",
     // 倒计时文本
     countdownText: [
         "恭祝全球华人新年快乐！",
-        "${year} 骐骥驰骋!"
+        "${year} 绵绵吉祥 喜气洋洋!"
     ],
     // 烟花祝福文本
     fireworkText: [
         "新年快乐",
-        "2026行大运",
+        "2027行大运",
         "马年大吉",
         "阖家欢乐",
-        "骐骥驰骋",
+        "绵绵吉祥",
         "和睦安康",
         "勇往直前",
         "锦绣前程",

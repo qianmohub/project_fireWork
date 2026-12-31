@@ -5,7 +5,7 @@ window.configData = {
     // 例如：设置为 "2025/12/31 23:59:00" 可以模拟距离跨年还有1分钟
     // 设置为 null 或空字符串则使用系统当前时间
     // debugTime: "2026/12/31 23:59:00",
-    debugTime: null",
+    debugTime: null,
 
     // 倒计时目标时间
     countdownTargetTime: "2027/01/01 00:00:00",
